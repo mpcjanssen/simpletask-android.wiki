@@ -14,8 +14,12 @@ Returns the timespan for the calendar appointment or `nil` if no appointment sho
 
 # onUpdate
 
-Is called when creating or changing tasks, allows rewriting of the task (for example to sort tags or lists)
+Is called when changing tasks, allows rewriting of the task (for example to sort tags or lists)
 
 # onComplete
 
 Maybe to replace the current recurrence implementation. Would be nice if this could call any random intent.
+
+# onCreation
+
+Suggested in #349. Is called when creating a task, will provide the source of the task (UI, intent, etc) to provide options to add tags for background tasks. 
