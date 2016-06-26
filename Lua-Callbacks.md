@@ -2,7 +2,7 @@ In order of probable implementation.
 
 # onFilter -> boolean
 
-This callback is called for every task in and shows the task (if return is `true`) or hides it.
+This callback is called for every task in and hides the task (if return is `false`) or shows it for any other return value.
 
 # onDisplay -> string (with formatting?)
 
