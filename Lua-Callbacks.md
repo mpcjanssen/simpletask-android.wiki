@@ -22,4 +22,4 @@ Maybe to replace the current recurrence implementation. Would be nice if this co
 
 # onCreation
 
-Suggested in #349. Is called when creating a task, will provide the source of the task (UI, intent, etc) to provide options to add tags for background tasks. 
+Suggested in #349. Is called when creating a task, will provide the source of the task (UI, intent, etc) to provide options to add tags for background tasks. Can call `onUpdate` if needed.
