@@ -1,5 +1,7 @@
 In order of probable implementation.
 
+Callback notation is documented [here](https://github.com/mpcjanssen/simpletask-android/blob/master/app/src/main/assets/script.en.md)
+
 # onFilter -> boolean
 
 This callback is called for every task in and hides the task (if return is `false`) or shows it for any other return value.
